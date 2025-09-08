@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Nunito Sans', sans-serif;
+  color: #f0f0f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1a6d8c;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.07) 2px, transparent 1px);
+  background-size: 30px 30px;
+  animation: movePattern 10s linear infinite;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 5%;
+  align-items: center;
+  background-color: rgba(26, 109, 140, 0.8);
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(141, 214, 238, 0.2);
+}
+
+.nav-name {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  position: relative;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-button {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px 25px;
+  border: 2px solid #6dd5ed;
+  border-radius: 30px;
+  background-color: transparent;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #34a9d1;
+  box-shadow: 0 0 12px rgba(109, 213, 237, 0.8);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+  margin-top: 40px;
+  background-color: rgba(26, 109, 140, 0.8);
+  border-top: 1px solid rgba(141, 214, 238, 0.2);
+}
+
+footer a {
+  color: #89d6ee;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #FFFFFF;
+}
+
+footer .fab {
+  font-size: 1.1rem;
+  margin-left: 10px;
+  color: #89d6ee;
+  transition: color 0.3s ease;
+}
+
+footer .fab:hover {
+  color: #FFFFFF;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px 20px; 
+  background-color: transparent;
+}
+
+header h1 {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 3.5rem;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+  transition: text-shadow 0.3s ease-in-out;
+}
+
+header h1:hover {
+  text-shadow: 0 0 15px rgba(255, 255, 255, 1);
+}
+
+.headshot-container {
+  display: inline-block;
+  border-radius: 50%;
+  border: 5px solid #1a6d8c;
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+  transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.headshot-container:hover {
+  box-shadow: 0 0 0 4px #6dd5ed; 
+  transform: scale(1.03) translateY(-5px);
+}
+
+header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  object-position: center 10%;
+}
+
+.address {
+ text-align: center;
+ max-width: 600px;
+ margin: 15px auto;
+ line-height: 1.6;
+ font-style: normal;
+ color: #d4eff7;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #FFFFFF;
+  text-align: center;
+  max-width: 600px;
+  margin: 15px auto;
+  line-height: 1.6;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.tagline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #6dd5ed;
+  transform-origin: center;
+  transition: transform 0.3s ease-out;
+}
+
+.tagline:hover::after {
+  transform: scaleX(1);
+}
+
+section {
+  padding: 20px 5%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+h2, h3 {
+  transition: text-shadow 0.3s ease-in-out;
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #89d6ee;
+  border-bottom: 2px solid rgba(141, 214, 238, 0.3);
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+h3 {
+  font-family: 'Nunito Sans', sans-serif;
+  color: #FFFFFF;
+}
+
+h2:hover, h3:hover {
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+hr {
+  border: 1px solid #ccc;
+}
+
+section dl {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 15px;
+}
+
+section dt, section dd {
+  font-weight: bold;
+}
+
+section ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+section#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+section#skills li {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  background-color: #1a6d8c;
+  transition: transform 0.2s ease;
+}
+
+section#skills li:hover {
+  transform: translateY(-3px);
+  cursor: default;
+}
+
+section#skills li:nth-child(2n) {
+  background-color: #257a9e;
+}
+
+section#skills li:nth-child(3n) {
+  background-color: #155b78;
+}
+
+section#skills li:nth-child(4n) {
+  background-color: #1e84a9;
+}
+
+section a {
+  color: #89d6ee;
+  text-decoration: none;
+}
+
+section a:hover {
+  text-decoration: underline;
+}
+
+.three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background-color: rgba(26, 109, 140, 0.7);
+  border: 1px solid rgba(109, 213, 237, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: inset 0 0 0 3px #fff;
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 680px) {
+    nav {
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .three-col {
+      grid-template-columns: 1fr;
+    }
+}
+
+.one-col {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+input, textarea {
+   width: 100%;
+   padding: 12px;
+   margin-bottom: 20px;
+   border: 1px solid #6dd5ed;
+   border-radius: 5px;
+   background-color: rgba(10, 38, 71, 0.5);
+   color: #f0f0f0;
+   font-size: 1rem;
+   box-sizing: border-box;
+}
+
+@keyframes movePattern {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 100px 50px;
+  }
+}
+
+button {
+  color: #FFFFFF;
+  font-weight: bold;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 1rem;
+  padding: 12px 25px;
+  border: 2px solid #6dd5ed;
+  border-radius: 30px;
+  background-color: transparent;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background-color: #34a9d1;
+  box-shadow: 0 0 20px #6dd5ed;
+}
